@@ -75,7 +75,7 @@ AI 夥伴陪你聊天：按住說話，角色會聆聽、思考，再用語音�
 
 AI 遙控把一句話變成交給電腦上 AI 助理的任務。選助理、用語音或注音輸入、確認送出。等待時會有光環轉動；完成後可以讀回覆，或聽語音摘要。只列出電腦上裝好的助理。預設需要配對碼，自己家的網路可以關掉。離開畫面後，回覆會用訊息泡泡通知。
 
-跟龍說話、AI 夥伴和 AI 遙控都需要網路和電腦端配套程式，AI 對話還需要你自己的 AI 帳號；龍寵照顧、飛行、對戰、小遊戲和工具則直接在裝置上就能用。
+跟龍說話、AI 夥伴和 AI 遙控都需要網路和配套主機，AI 對話還需要你自己的 AI 帳號。配套主機可以是 Windows 電腦端程式、Android 端程式，或放在家中路由器上常駐的路由器主機；用路由器主機時，不必另外開電腦或手機。龍寵照顧、飛行、對戰、小遊戲和工具則直接在裝置上就能用。
 
 [到官網看 AI →](https://dreamcloud.ccwu.cc/ai/)
 
@@ -100,7 +100,7 @@ AI 遙控把一句話變成交給電腦上 AI 助理的任務。選助理、用�
 
 橋上跑者可以自己玩，也能邀請附近另一支裝置一起過橋。有章節、上下層平台和檢查點，進度會留到下次。
 
-另外還有炸彈人、猜拳、井字。電腦鍵盤或 Android 手機可以當手把，炸彈人、龍之對決、龍之地圖、小精靈都接得上。
+另外還有炸彈人、猜拳、井字。猜拳和井字可以找附近的朋友對戰，也可以選「對戰電腦」一個人玩。電腦鍵盤或 Android 手機可以當手把，炸彈人、龍之對決、龍之地圖、小精靈都接得上。
 
 [到官網看遊戲 →](https://dreamcloud.ccwu.cc/games/)
 
@@ -115,7 +115,7 @@ AI 遙控把一句話變成交給電腦上 AI 助理的任務。選助理、用�
 #### 其他 App
 
 - **即時通：** 按住說話傳訊。可以接 LINE、Telegram、Discord、Slack、WhatsApp、企業微信或 FB Messenger，在電腦端或 Android 端選。
-- **對講機：** 選附近的好友，按住說話，也能傳文字。
+- **對講機：** 選附近的好友，按住說話，也能傳文字。連在同一台路由器上的裝置會優先直接傳送；不在同一個網路時，可以由路由器轉送。同一台路由器上的裝置就算用不同的 PIN，也能在同一個對講房間互相傳語音和文字。
 - **單字學習：** 文字和注音一起看，按住說話跟著念。
 - **數字書寫：** 從 1 寫到 100，沿著虛線和箭頭描。可以聽中英文發音；語音沒連上時一樣能寫。
 - **注音教學：** 37 個注音符號，一筆一筆沿著虛線描，也可以聽發音。
@@ -123,8 +123,11 @@ AI 遙控把一句話變成交給電腦上 AI 助理的任務。選助理、用�
 - **家長模式：** 密碼保護。可以設定哪些 App 要顯示、能用多久、上課時間表。
 - **時鐘與計算機：** 鬧鐘、碼表、計時；簡易計算和工程計算。
 - **設定：** Wi‑Fi、亮度、音量、裝置名稱、自動校時、語言。開機會自動連回記住的網路。按住電源鍵約 1 秒開機；畫面卡住時長按約 6 秒可以強制關機。
+- **充電顯示電量：** 關機狀態下插上 USB 充電時，畫面會顯示電量百分比。5 秒沒有觸碰就熄滅，輕按電源鍵或再碰一下螢幕會重新顯示；插著 USB 時按住電源鍵約 1 秒再放開，就能進入正常系統。
 
 Windows 電腦端程式是一個檔案，雙擊就能用，第一次開啟會帶你完成設定。Android 端也能串接通訊平台、選英文語音、當遊戲手把。兩邊都會顯示裝置目前的韌體版本。
+
+裝置程式也可以從官網的[更新裝置程式](https://dreamcloud.ccwu.cc/update/)頁面寫入：用 Chrome 或 Edge，以 USB 接上裝置即可。
 
 [到官網看其他 App →](https://dreamcloud.ccwu.cc/apps/)
 
@@ -211,6 +214,12 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 
 完整日誌在官網的[更新與開發進度](https://dreamcloud.ccwu.cc/updates/)，討論區也有每天的紀錄。
 
+- **12/13** 畫面更新速度提升，觸控反應更快。修正數字書寫與注音手寫時，圓弧筆畫可能被記成直線的問題。
+- **12/7** 新增路由器主機，不用開電腦或手機也能使用 AI 功能。對講機在同一台路由器上的裝置可以互相傳話，不同網路時由路由器轉送。官網新增更新裝置程式頁面。
+- **12/4** 井字與猜拳新增「對戰電腦」，可以一個人玩。關機狀態下充電時會顯示電量。上方狀態列改成往下拉一段才出現，比較不會誤觸。
+- **11/26** 修正猜拳與井字開啟時可能當機的問題。龍寵在死掉前會先保存當時的狀態作為備份。
+- **11/19** 修正對講機、即時通、單字學習偶爾顯示「資源不足」、無法開啟的問題。
+- **11/13** 開機更快，觸控更靈敏。Android TV 新增「AI 伴侶」語音對話畫面。
 - **10/28** 即時通換成信封圖示。新增數字書寫和注音教學。
 - **10/26** 官網換上新的實機畫面。遊戲頁補上橋上跑者，計步頁換上新版健走與步數目標。
 - **10/25** 橋上跑者可以邀請附近另一支裝置雙人合作。
@@ -222,7 +231,7 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 ### 常見問題
 
 **沒有網路還能用嗎？**  
-養龍、飛行、對戰、小遊戲和工具都可以。跟龍說話和 AI 功能要連網，也要開著電腦端程式。
+養龍、飛行、對戰、小遊戲和工具都可以。跟龍說話和 AI 功能要連網，也要有配套主機：電腦端程式、Android 端程式，或路由器主機。
 
 **適合小朋友用嗎？**  
 可以。家長模式有密碼保護，能決定顯示哪些 App、設定上課時段，介面也有注音。
@@ -231,7 +240,7 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 不用，放口袋也可以，在設定裡選就好。
 
 **電腦端要裝什麼？**  
-一個 Windows 程式檔，雙擊就能用。AI 功能和鍵盤手把會用到它；即時通和手把也可以改用 Android 端程式。
+一個 Windows 程式檔，雙擊就能用。AI 功能和鍵盤手把會用到它；即時通和手把也可以改用 Android 端程式。AI 功能也可以改用放在家中路由器上的路由器主機，不必另外開電腦。
 
 **網站上的畫面是實機嗎？**  
 都是實機截圖。目前還在開發，正式版可能會有些不同。
@@ -303,7 +312,7 @@ The companion listens while you hold to talk, then answers by voice. It connects
 
 AI Remote turns one sentence into a task for an AI assistant on your computer. Pick the assistant, dictate or type with Zhuyin, then confirm. A spinning ring shows it is working. When it finishes, you can read the reply or hear a short spoken summary. Only assistants installed on that computer are listed. A pairing code is on by default, and you can turn it off on your home network. If you leave the screen, the reply comes back as a message bubble.
 
-Talking with the dragon, AI Companion, and AI Remote need a network and the computer companion app, and AI chat also needs your own AI account. Dragon care, flights, duels, games, and tools work on the device alone.
+Talking with the dragon, AI Companion, and AI Remote need a network and a companion host, and AI chat also needs your own AI account. The host can be the Windows companion, the Android app, or a router host that stays on at home, so no computer or phone has to be running. Dragon care, flights, duels, games, and tools work on the device alone.
 
 [AI on the website →](https://dreamcloud.ccwu.cc/ai/)
 
@@ -326,7 +335,7 @@ In the Pac-Man-style maze game (小精靈), the mouth opens toward the way it mo
 
 Bridge Runner can be played alone, or with a nearby second device. It has chapters, upper and lower paths, and checkpoints. Progress is still there the next time you open it.
 
-Bomber, rock-paper-scissors, and tic-tac-toe are there too. A computer keyboard or an Android phone can be the controller for Bomber, dragon duel, the dragon map, and the maze game.
+Bomber, rock-paper-scissors, and tic-tac-toe are there too. Rock-paper-scissors and tic-tac-toe can be played against a nearby friend, or alone against the computer with "Play AI". A computer keyboard or an Android phone can be the controller for Bomber, dragon duel, the dragon map, and the maze game.
 
 [Games on the website →](https://dreamcloud.ccwu.cc/games/)
 
@@ -341,7 +350,7 @@ Bomber, rock-paper-scissors, and tic-tac-toe are there too. A computer keyboard 
 #### Other apps
 
 - **Messenger:** hold to talk. On the computer or Android app, connect LINE, Telegram, Discord, Slack, WhatsApp, WeCom, or Facebook Messenger.
-- **Walkie-talkie:** pick a nearby friend, hold to talk, or send text.
+- **Walkie-talkie:** pick a nearby friend, hold to talk, or send text. Devices on the same router send to each other directly first; when they are not on the same network, the router relays. Devices on the same router can talk in one walkie-talkie room even if they use different PINs.
 - **Vocabulary:** see the word with Zhuyin, then hold and say it.
 - **Number writing:** trace 1 through 100 along the dotted strokes and arrows. It can speak the number in Chinese and English. Writing still works when the voice is offline.
 - **Zhuyin practice:** trace all 37 Zhuyin symbols, one stroke at a time, and hear each one.
@@ -349,8 +358,11 @@ Bomber, rock-paper-scissors, and tic-tac-toe are there too. A computer keyboard 
 - **Parent mode:** a password gate for which apps appear, how long they can be used, and a class schedule.
 - **Clock and calculator:** alarm, stopwatch, and timer; a simple calculator and a scientific one.
 - **Settings:** Wi‑Fi, brightness, volume, device name, clock sync, and language. Boot reconnects to a remembered network. Hold the power key for about one second to turn on. If the screen sticks, hold it for about six seconds to force power off.
+- **Charging battery display:** when USB charging is plugged in while the device is off, the screen shows the battery percentage. It turns off after 5 seconds without a touch, and a short press of the power key or another touch brings it back. While USB is connected, hold the power key for about one second and release it to enter the normal system.
 
 The Windows companion is one file. Double-click it, and the first launch walks through setup. The Android app can connect chat services, choose an English voice, and act as a game controller. Both show the firmware version on the device.
+
+The device software can also be written from the [update page](https://dreamcloud.ccwu.cc/update/) on the website: use Chrome or Edge with the device connected over USB.
 
 [Other apps on the website →](https://dreamcloud.ccwu.cc/apps/)
 
@@ -415,6 +427,12 @@ The icons are in the [picture row above](#app-icons).
 
 The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The forum has the day-by-day notes.
 
+- **Dec 13** Faster screen updates and quicker touch response. Fixed curved strokes in number writing and Zhuyin handwriting sometimes being recorded as straight lines.
+- **Dec 7** Added the router host, so AI features work without a computer or phone running. Walkie-talkie devices on the same router can talk to each other, and the router relays when they are on different networks. A device update page was added to the website.
+- **Dec 4** Tic-tac-toe and rock-paper-scissors added "Play AI" for solo play. The battery level shows while charging from the off state. The top status bar now needs a longer downward swipe, so it opens less often by accident.
+- **Nov 26** Fixed rock-paper-scissors and tic-tac-toe sometimes crashing when opened. The dragon now saves its state right before it dies, as a backup.
+- **Nov 19** Fixed walkie-talkie, messenger, and vocabulary sometimes failing to open with a low-resource message.
+- **Nov 13** Faster startup and more responsive touch. Added an "AI Companion" voice chat screen for Android TV.
 - **Oct 28** Messenger uses the envelope icon. Number writing and Zhuyin practice were added.
 - **Oct 26** New device screenshots on the website, including Bridge Runner and the walking goals.
 - **Oct 25** Bridge Runner can invite a nearby device for co-op.
@@ -426,7 +444,7 @@ The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The 
 ### Questions
 
 **Does it work without internet?**  
-Raising the dragon, flights, duels, games, and tools all work. Talking with the dragon and the AI features need a network and the computer app running.
+Raising the dragon, flights, duels, games, and tools all work. Talking with the dragon and the AI features need a network and a companion host: the computer app, the Android app, or the router host.
 
 **Is it OK for kids?**  
 Yes. Password-protected parent mode lets you choose which apps show and set class hours, and the interface includes Zhuyin.
@@ -435,7 +453,7 @@ Yes. Password-protected parent mode lets you choose which apps show and set clas
 No. A pocket works too; just pick it in settings.
 
 **What do I install on the computer?**  
-One Windows program file; double-click to run. AI features and the keyboard controller use it. Messenger and the controller can use the Android app instead.
+One Windows program file; double-click to run. AI features and the keyboard controller use it. Messenger and the controller can use the Android app instead. AI features can also use a router host that stays on at home, so no computer has to be running.
 
 **Are the pictures from a real device?**  
 Yes, all real screenshots. It is still in development, so the final version may look a little different.
