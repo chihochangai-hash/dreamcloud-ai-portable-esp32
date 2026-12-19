@@ -13,8 +13,19 @@ Dreamcloud runs on Waveshare's 1.75-inch round AMOLED board. The board is theirs
 
 [中文](#中文) · [English](#english)
 
-它還在開發中。這個儲存庫目前先放專案介紹、實機畫面和 App 圖示，**韌體原始碼尚未放上**。  
-Still in development. This repository currently holds the introduction, device screenshots, and app icons. **Firmware source is not published yet.**
+它還在開發中。這個儲存庫目前先放專案介紹、實機畫面和 App 圖示，**韌體原始碼不放上**。  
+Still in development. This repository holds the introduction, device screenshots, and app icons. **Firmware source is not published.**
+
+**離線公開測試韌體 / Offline public test firmware：** [alpha202612200028](https://github.com/chihochangai-hash/dreamcloud-ai-portable-esp32/releases/tag/alpha202612200028)
+
+這一版只提供燒錄用的 bin，沒有原始碼。它是離線公開測試版：需要配套主機（Windows、Android 或路由器 Host）的 App 和相關功能已移除，裝置可以不連主機試用。這個頁面的介紹和截圖是完整開發中的產品；測試韌體是縮減過的離線版。  
+This release is flashable binaries only. Source code is not included. It is an offline public test: apps that need a companion host, and the features tied to that host, are removed, so the device can be tried without a host. The introduction and screenshots on this page describe the full product still in development. The test firmware is a reduced offline build.
+
+已移除：AI 夥伴、AI 遙控、單字學習、對講機、即時通，龍寵的語音對話、Host 記憶與備份，設定裡的 Host、DDNS 與子網，以及數字書寫、注音教學的語音朗讀。龍寵照顧、飛行、對戰、計步、小遊戲和裝置上的工具仍可使用。Wi-Fi 只留下對時，以及龍寵、炸彈人、橋上跑者的區網對戰。  
+Removed: AI Companion, AI Remote, Vocabulary, Walkie Talkie, Messenger, dragon voice chat, host memory and backup, Host / DDNS / subnet settings, and spoken readout in Number Writing and Zhuyin Practice. Pet care, flight, duel, step counting, games, and on-device tools remain. Wi-Fi stays for clock sync and for local Dragon, Bomber, and Bridge matches.
+
+整包 [`dreamcloud-alpha202612200028-full.bin`](https://github.com/chihochangai-hash/dreamcloud-ai-portable-esp32/releases/download/alpha202612200028/dreamcloud-alpha202612200028-full.bin) 從 `0x0` 寫入，適合空白板；會清掉 Wi-Fi、設定和龍的存檔。已有目前分割表的裝置可只把 [`dreamcloud-alpha202612200028-app.bin`](https://github.com/chihochangai-hash/dreamcloud-ai-portable-esp32/releases/download/alpha202612200028/dreamcloud-alpha202612200028-app.bin) 寫到 `0x10000`，存檔會留著。板子是 Waveshare ESP32-S3-Touch-AMOLED-1.75C，32 MB flash。  
+`dreamcloud-alpha202612200028-full.bin` is written at `0x0` for a blank board and clears Wi-Fi, settings, and the dragon save. A board that already has the current partition table can take `dreamcloud-alpha202612200028-app.bin` at `0x10000` and keep that save. Board: Waveshare ESP32-S3-Touch-AMOLED-1.75C, 32 MB flash.
 
 <p>
   <img src="docs/screenshots/launcher.png" width="220" alt="Launcher: AI Companion, AI Remote, vocabulary, and the pet dragon. The outer ring is today's step count.">
