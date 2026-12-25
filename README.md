@@ -242,7 +242,7 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 Dreamcloud 專案從 2026/5/10 開始。以下是早期開發期間（2026/5/10 至 10/11）的每日重點，包含裝置、Windows 主機與 Android 主機的更新，與上方「最近的進度」分開列出。完整日誌在官網的[更新與開發進度](https://dreamcloud.ccwu.cc/updates/)「早期更新紀錄」。
 
 <details>
-<summary>展開早期更新紀錄（共 56 天）</summary>
+<summary>展開早期更新紀錄（共 57 天）</summary>
 
 - **10/11** AI 遙控回覆辨識改善
 - **10/10** 介面顯示修正
@@ -279,6 +279,7 @@ Dreamcloud 專案從 2026/5/10 開始。以下是早期開發期間（2026/5/10 
 - **7/22** Android 主機登場
 - **7/18** 井字遊戲、龍寵對決
 - **7/17** 井字遊戲、龍之地圖
+- **7/16** LINE 訊息顯示裝置名稱
 - **7/11** 龍蛋互動
 - **7/10** 龍寵進度存檔
 - **7/6** 龍寵 App 成形
@@ -519,7 +520,7 @@ The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The 
 The Dreamcloud project started on May 10, 2026. These are the daily highlights from the early development period (May 10 to Oct 11, 2026), including updates to the device, the Windows host and the Android host, listed separately from "Recent progress" above. The full log is in the "Early update history" section of the [updates page](https://dreamcloud.ccwu.cc/updates/).
 
 <details>
-<summary>Show early update history (56 days)</summary>
+<summary>Show early update history (57 days)</summary>
 
 - **Oct 11** Better recognition of AI Remote replies
 - **Oct 10** Interface display fixes
@@ -556,6 +557,7 @@ The Dreamcloud project started on May 10, 2026. These are the daily highlights f
 - **Jul 22** Android host app arrives
 - **Jul 18** Tic-tac-toe, dragon duels
 - **Jul 17** Tic-tac-toe, dragon map
+- **Jul 16** LINE messages show the device name
 - **Jul 11** Dragon egg interaction
 - **Jul 10** Dragon progress saving
 - **Jul 6** Dragon app takes shape
