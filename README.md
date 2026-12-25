@@ -237,6 +237,68 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 - **10/16** 健走上線。Windows 電腦端程式收成一個檔案就能用。
 - **10/13** 即時通可以在電腦端選擇要接哪一個通訊平台。
 
+### 早期更新紀錄（2026/5/10–10/11）
+
+Dreamcloud 專案從 2026/5/10 開始。以下是早期開發期間（2026/5/10 至 10/11）的每日重點，與上方「最近的進度」分開列出。完整日誌在官網的[更新與開發進度](https://dreamcloud.ccwu.cc/updates/)「早期更新紀錄」。
+
+<details>
+<summary>展開早期更新紀錄（共 52 天）</summary>
+
+- **10/11** AI 遙控回覆辨識改善
+- **10/10** 介面顯示修正
+- **10/9** 龍寵雲朵場景
+- **10/3** 電腦端更新裝置程式
+- **10/2** 龍寵記憶
+- **9/21** AI 遙控回覆更可靠
+- **9/20** 龍寵進度備份、關機 App
+- **9/19** 龍蛋孵化、龍寵命名
+- **9/14** 觸控更靈敏、龍寵遊戲更順暢
+- **9/13** 遊戲對戰顯示優化
+- **9/12** 系統設定分類整理
+- **9/10** 龍寵語音、龍寵選單圖示
+- **9/9** 介面語言切換、開機動畫、新 App 圖示
+- **9/8** AI 遙控、注音語音輸入
+- **9/1** 電腦端介面改版、對講機按住說話
+- **8/31** 電腦端開機自動啟動、對講機歷史紀錄
+- **8/28** Windows 電腦端程式
+- **8/26** 龍寵動作更自然
+- **8/11** 單字學習畫面優化
+- **8/5** 注音顯示調整
+- **8/2** 家長模式、AI 回覆顯示注音
+- **8/1** 遊戲背景音樂、龍寵小動畫
+- **7/30** 對講機裝置篩選
+- **7/29** 工程計算機、對講機更穩定
+- **7/28** 對講機登場
+- **7/26** 注音輸入、家長模式
+- **7/25** 炸彈人遊戲
+- **7/23** 單字學習、彩色字型
+- **7/19** 猜拳、龍寵火球
+- **7/18** 井字遊戲、龍寵對決
+- **7/17** 井字遊戲、龍之地圖
+- **7/11** 龍蛋互動
+- **7/10** 龍寵進度存檔
+- **7/6** 龍寵 App 成形
+- **7/5** 龍寵成長與探索
+- **6/28** 像素龍寵物
+- **6/11** 像素風電子寵物
+- **6/4** 可選擇不同 AI 服務
+- **6/3** 關閉 App 更穩定
+- **5/31** 時鐘 App
+- **5/29** 寵物對戰雛形
+- **5/27** LINE 操作更穩定、時鐘雛形
+- **5/26** LINE 語音傳訊
+- **5/23** 電子寵物登場
+- **5/22** 音量確認提示音
+- **5/21** 防止螢幕烙印
+- **5/19** AI 表情更穩定、Wi-Fi 圖示顏色修正
+- **5/17** AI 夥伴更穩定
+- **5/15** 按住說話更穩定
+- **5/14** AI 夥伴畫面置中、對話更穩
+- **5/13** AI 回覆逐句串流
+- **5/10** AI 語音夥伴起步
+
+</details>
+
 ### 常見問題
 
 **沒有網路還能用嗎？**  
@@ -447,6 +509,68 @@ The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The 
 - **Oct 19** Hold the power key for about one second to turn on. Hold for about six seconds to force power off.
 - **Oct 16** The walking app arrived. The Windows companion became a single file.
 - **Oct 13** Messenger can choose which chat service to connect, from the computer app.
+
+### Early update history (May 10 – Oct 11, 2026)
+
+The Dreamcloud project started on May 10, 2026. These are the daily highlights from the early development period (May 10 to Oct 11, 2026), listed separately from "Recent progress" above. The full log is in the "Early update history" section of the [updates page](https://dreamcloud.ccwu.cc/updates/).
+
+<details>
+<summary>Show early update history (52 days)</summary>
+
+- **Oct 11** Better recognition of AI Remote replies
+- **Oct 10** Interface display fixes
+- **Oct 9** Dragon cloud scene
+- **Oct 3** Device updates from the computer app
+- **Oct 2** Dragon memory
+- **Sep 21** More reliable AI Remote replies
+- **Sep 20** Dragon progress backup, power-off app
+- **Sep 19** Dragon egg hatching, dragon naming
+- **Sep 14** More responsive touch, smoother dragon games
+- **Sep 13** Game match display improvements
+- **Sep 12** System settings grouped into categories
+- **Sep 10** Dragon voice, dragon menu icon
+- **Sep 9** Interface language switching, boot animation, new app icons
+- **Sep 8** AI Remote, Zhuyin voice input
+- **Sep 1** Companion app redesign, walkie-talkie push-to-talk
+- **Aug 31** Companion app starts with Windows, walkie-talkie history
+- **Aug 28** Windows companion app
+- **Aug 26** More natural dragon movement
+- **Aug 11** Vocabulary screen improvements
+- **Aug 5** Zhuyin display adjustments
+- **Aug 2** Parent mode, Zhuyin shown with AI replies
+- **Aug 1** Game background music, small dragon animations
+- **Jul 30** Walkie-talkie device filtering
+- **Jul 29** Engineering calculator, steadier walkie-talkie
+- **Jul 28** Walkie-talkie arrives
+- **Jul 26** Zhuyin input, parent mode
+- **Jul 25** Bomber game
+- **Jul 23** Vocabulary learning, color fonts
+- **Jul 19** Rock-paper-scissors, dragon fireballs
+- **Jul 18** Tic-tac-toe, dragon duels
+- **Jul 17** Tic-tac-toe, dragon map
+- **Jul 11** Dragon egg interaction
+- **Jul 10** Dragon progress saving
+- **Jul 6** Dragon app takes shape
+- **Jul 5** Dragon growth and exploration
+- **Jun 28** Pixel dragon pet
+- **Jun 11** Pixel-style digital pet
+- **Jun 4** Choice of AI services
+- **Jun 3** More reliable app closing
+- **May 31** Clock app
+- **May 29** Early pet battles
+- **May 27** Steadier LINE controls, early clock
+- **May 26** LINE voice messaging
+- **May 23** Digital pet arrives
+- **May 22** Volume confirmation tone
+- **May 21** Screen burn-in protection
+- **May 19** Steadier AI expressions, Wi-Fi icon color fixed
+- **May 17** More stable AI companion
+- **May 15** More reliable push-to-talk
+- **May 14** AI companion layout centered, steadier conversations
+- **May 13** AI replies streamed sentence by sentence
+- **May 10** AI voice companion takes shape
+
+</details>
 
 ### Questions
 
