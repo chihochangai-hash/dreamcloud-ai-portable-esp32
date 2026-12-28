@@ -226,6 +226,9 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 - **12/29** 修正龍寵備份還原到另一台裝置或更換龍寵後彩虹可能歸零的問題，並自動修補舊備份。還原時加強資料檢查並立即套用最新狀態；同步修正三台主機備份處理、手錶記憶同步與路由器管理頁顯示問題。
 - **12/28** 新增龍寵記憶系統，記憶直接保存在手錶裡，更換電腦、手機或路由器主機也能延續。每隻龍寵會依日常互動養成不同個性與羈絆等級，並記住習慣、共同回憶、筆記與日記；記憶滿載時改在背景摘要。電腦、手機與路由器主機新增連線後自動備份與手動還原（不包含語音原話）。
 - **12/27** 橋上跑者第一輪通關後可自由選擇「月光模式」或「挑戰夜晚」，解鎖後在暫停或遊戲結束選單中隨時切換燭光與月光模式。
+- **12/21** 透過路由器主機使用對講機時，對方裝置播放的語音音量提高約三成，更容易聽清楚。
+- **12/20** 離線測試版開放試用，不用搭配主機即可在裝置上體驗主要功能；待機與關機充電更省電、減少發熱。路由器主機新增 LINE 語音傳送支援，家中網路下連線更直接，並修正龍寵彩虹道具可能沿用舊紀錄的問題。
+- **12/17** 橋上夜巡換上 8-bit 復古畫面、簡化操控並新增尖刺與彈簧機關。龍寵在日常狀態好時會自己噴火，連點兩下也更容易觸發；主機新增可選的 AI 服務，並修正孵蛋進度、彩虹數量與主畫面翻頁偶發異常。
 - **12/13** 畫面更新速度提升，觸控反應更快。修正數字書寫與注音手寫時，圓弧筆畫可能被記成直線的問題。
 - **12/7** 新增路由器主機，不用開電腦或手機也能使用 AI 功能。對講機在同一台路由器上的裝置可以互相傳話，不同網路時由路由器轉送。官網新增更新裝置程式頁面。
 - **12/4** 井字與猜拳新增「對戰電腦」，可以一個人玩。關機狀態下充電時會顯示電量。上方狀態列改成往下拉一段才出現，比較不會誤觸。
@@ -507,6 +510,9 @@ The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The 
 - **Dec 29** Fixed rainbow counts sometimes resetting to zero when restoring a dragon backup to another device or switching dragons, with automatic repair for older backups. Restores now validate data more strictly and apply the updated dragon state right away. Also fixed host backup handling, watch memory sync, and a brief display glitch on the router host page.
 - **Dec 28** Added the Dragon Memory system, stored right on the watch so it carries across computer, phone, and router hosts. Each dragon grows its own personality and bond level from daily play, steps, and chats, remembering habits, milestones, notes, and a diary, with background summarization when full. Computer, phone, and router hosts now auto-backup the dragon on connect and support manual restore (excluding spoken quotes for privacy).
 - **Dec 27** After clearing round 1 of Bridge Runner, players can now choose between Moonlight mode and Night mode instead of being locked in, and toggle between Candlelight and Moonlight anytime from the Pause or Game Over menu.
+- **Dec 21** Walkie-talkie playback volume through the router host is about 30% louder, making voice messages easier to hear.
+- **Dec 20** Released the offline test build for standalone device tryouts without a companion host, with lower standby power draw and cooler off-state charging. The router host gained LINE voice sending and more direct home-network connections, and fixed an issue where dragon rainbow items could carry over from old saves.
+- **Dec 17** Bridge Runner got an 8-bit retro look, simpler controls, and spike/spring obstacles. The dragon now breathes fire on its own when happy and responds more easily to double-taps. Added an extra AI service option on hosts, and fixed occasional issues with egg progress, rainbow counts, and home-screen paging.
 - **Dec 13** Faster screen updates and quicker touch response. Fixed curved strokes in number writing and Zhuyin handwriting sometimes being recorded as straight lines.
 - **Dec 7** Added the router host, so AI features work without a computer or phone running. Walkie-talkie devices on the same router can talk to each other, and the router relays when they are on different networks. A device update page was added to the website.
 - **Dec 4** Tic-tac-toe and rock-paper-scissors added "Play AI" for solo play. The battery level shows while charging from the off state. The top status bar now needs a longer downward swipe, so it opens less often by accident.
