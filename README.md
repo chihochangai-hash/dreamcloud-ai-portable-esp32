@@ -223,7 +223,8 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 
 完整日誌在官網的[更新與開發進度](https://dreamcloud.ccwu.cc/updates/)，討論區也有每天的紀錄。
 
-- **12/29** 修正龍寵備份還原到另一台裝置或更換龍寵後彩虹可能歸零的問題，並自動修補舊備份。還原時加強資料檢查並立即套用最新狀態；同步修正三台主機備份處理、手錶記憶同步與路由器管理頁顯示問題。
+- **12/30** 龍寵換上多關節連動的新版動作繪製，畫面流暢度提升約一倍；支援語音與手勢觸發十多種互動動作（噴火、揮手、搖尾巴、害羞、跳舞、伸懶腰、鞠躬等）。新增首次開機語言選擇畫面；優化陰影與轉身效能、統一單字學習注音格式，並讓路由器主機對講機回應更即時。
+- **12/29** 龍寵死亡畫面現在會保持與主機連線，可直接從主機還原救回龍寵；手動匯出死龍或新蛋不再覆蓋既有的活龍最新備份。修正還原後彩虹可能歸零、主機備份處理、手錶記憶同步與紀念日誤判，並改善多支裝置共用 PIN 時的顯示、防重複與獨立備份還原。
 - **12/28** 新增龍寵記憶系統，記憶直接保存在手錶裡，更換電腦、手機或路由器主機也能延續。每隻龍寵會依日常互動養成不同個性與羈絆等級，並記住習慣、共同回憶、筆記與日記；記憶滿載時改在背景摘要。電腦、手機與路由器主機新增連線後自動備份與手動還原（不包含語音原話）。
 - **12/27** 橋上跑者第一輪通關後可自由選擇「月光模式」或「挑戰夜晚」，解鎖後在暫停或遊戲結束選單中隨時切換燭光與月光模式。
 - **12/21** 透過路由器主機使用對講機時，對方裝置播放的語音音量提高約三成，更容易聽清楚。
@@ -507,7 +508,8 @@ The icons are in the [picture row above](#app-icons).
 
 The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The forum has the day-by-day notes.
 
-- **Dec 29** Fixed rainbow counts sometimes resetting to zero when restoring a dragon backup to another device or switching dragons, with automatic repair for older backups. Restores now validate data more strictly and apply the updated dragon state right away. Also fixed host backup handling, watch memory sync, and a brief display glitch on the router host page.
+- **Dec 30** Upgraded the dragon to articulated multi-part motion with roughly double the animation smoothness, plus over a dozen interactive actions triggered by voice or swipe gestures (fire breath, waving, tail wag, shy blush, dancing, stretching, bowing, and more). Added a first-boot language picker, improved shadow and mirror rendering efficiency, unified Zhuyin formatting for vocabulary lookup, and made router-host walkie-talkie responses more immediate.
+- **Dec 29** The dragon death screen now stays connected so you can restore your dragon from the host, and manually exporting a dead dragon or fresh egg no longer overwrites the latest live-dragon backup. Fixed rainbow counts resetting on restore, host backup handling, memory sync and anniversary detection, and improved display isolation and per-watch backup restores when multiple watches share a PIN on the router host.
 - **Dec 28** Added the Dragon Memory system, stored right on the watch so it carries across computer, phone, and router hosts. Each dragon grows its own personality and bond level from daily play, steps, and chats, remembering habits, milestones, notes, and a diary, with background summarization when full. Computer, phone, and router hosts now auto-backup the dragon on connect and support manual restore (excluding spoken quotes for privacy).
 - **Dec 27** After clearing round 1 of Bridge Runner, players can now choose between Moonlight mode and Night mode instead of being locked in, and toggle between Candlelight and Moonlight anytime from the Pause or Game Over menu.
 - **Dec 21** Walkie-talkie playback volume through the router host is about 30% louder, making voice messages easier to hear.
