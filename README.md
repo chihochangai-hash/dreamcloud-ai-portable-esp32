@@ -16,7 +16,7 @@ Dreamcloud runs on Waveshare's 1.75-inch round AMOLED board. The board is theirs
 它還在開發中。這個儲存庫目前先放專案介紹、實機畫面和 App 圖示，**韌體原始碼不放上**。  
 Still in development. This repository holds the introduction, device screenshots, and app icons. **Firmware source is not published.**
 
-**離線公開測試韌體 / Offline public test firmware：** [alpha202612301907](https://github.com/chihochangai-hash/dreamcloud-ai-portable-esp32/releases/tag/alpha202612301907)
+**離線公開測試韌體 / Offline public test firmware：** [alpha202612310936](https://github.com/chihochangai-hash/dreamcloud-ai-portable-esp32/releases/tag/alpha202612310936)
 
 這一版只提供燒錄用的 bin，沒有原始碼。它是離線公開測試版：需要配套主機（Windows、Android 或路由器 Host）的 App 和相關功能已移除，裝置可以不連主機試用。這個頁面的介紹和截圖是完整開發中的產品；測試韌體是縮減過的離線版。  
 This release is flashable binaries only. Source code is not included. It is an offline public test: apps that need a companion host, and the features tied to that host, are removed, so the device can be tried without a host. The introduction and screenshots on this page describe the full product still in development. The test firmware is a reduced offline build.
@@ -24,8 +24,8 @@ This release is flashable binaries only. Source code is not included. It is an o
 已移除：AI 夥伴、AI 遙控、單字學習、對講機、即時通，龍寵的語音對話、Host 記憶與備份，設定裡的 Host、DDNS 與子網，以及數字書寫、注音教學的語音朗讀。龍寵照顧、飛行、對戰、計步、小遊戲和裝置上的工具仍可使用。Wi-Fi 只留下對時，以及龍寵、炸彈人、橋上跑者的區網對戰。  
 Removed: AI Companion, AI Remote, Vocabulary, Walkie Talkie, Messenger, dragon voice chat, host memory and backup, Host / DDNS / subnet settings, and spoken readout in Number Writing and Zhuyin Practice. Pet care, flight, duel, step counting, games, and on-device tools remain. Wi-Fi stays for clock sync and for local Dragon, Bomber, and Bridge matches.
 
-整包 [`dreamcloud-alpha202612301907-full.bin`](https://github.com/chihochangai-hash/dreamcloud-ai-portable-esp32/releases/download/alpha202612301907/dreamcloud-alpha202612301907-full.bin) 從 `0x0` 寫入，適合空白板；會清掉 Wi-Fi、設定和龍的存檔。已有目前分割表的裝置可只把 [`dreamcloud-alpha202612301907-app.bin`](https://github.com/chihochangai-hash/dreamcloud-ai-portable-esp32/releases/download/alpha202612301907/dreamcloud-alpha202612301907-app.bin) 寫到 `0x10000`，存檔會留著。板子是 Waveshare ESP32-S3-Touch-AMOLED-1.75C，32 MB flash。  
-`dreamcloud-alpha202612301907-full.bin` is written at `0x0` for a blank board and clears Wi-Fi, settings, and the dragon save. A board that already has the current partition table can take `dreamcloud-alpha202612301907-app.bin` at `0x10000` and keep that save. Board: Waveshare ESP32-S3-Touch-AMOLED-1.75C, 32 MB flash.
+整包 [`dreamcloud-alpha202612310936-full.bin`](https://github.com/chihochangai-hash/dreamcloud-ai-portable-esp32/releases/download/alpha202612310936/dreamcloud-alpha202612310936-full.bin) 從 `0x0` 寫入，適合空白板；會清掉 Wi-Fi、設定和龍的存檔。已有目前分割表的裝置可只把 [`dreamcloud-alpha202612310936-app.bin`](https://github.com/chihochangai-hash/dreamcloud-ai-portable-esp32/releases/download/alpha202612310936/dreamcloud-alpha202612310936-app.bin) 寫到 `0x10000`，存檔會留著。板子是 Waveshare ESP32-S3-Touch-AMOLED-1.75C，32 MB flash。  
+`dreamcloud-alpha202612310936-full.bin` is written at `0x0` for a blank board and clears Wi-Fi, settings, and the dragon save. A board that already has the current partition table can take `dreamcloud-alpha202612310936-app.bin` at `0x10000` and keep that save. Board: Waveshare ESP32-S3-Touch-AMOLED-1.75C, 32 MB flash.
 
 <p>
   <img src="docs/screenshots/launcher.png" width="220" alt="Launcher: AI Companion, AI Remote, vocabulary, and the pet dragon. The outer ring is today's step count.">
@@ -223,6 +223,7 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 
 完整日誌在官網的[更新與開發進度](https://dreamcloud.ccwu.cc/updates/)，討論區也有每天的紀錄。
 
+- **12/31** 橋上跑者擴充至 6 關（新增「幽霧之橋」與「餘燼裂橋」），加入霧靈、暗影劍兵、赤紅火史萊姆 3 種新敵人與三階裝備外觀切換系統，並優化介面與畫面重繪。炸彈人新增「踢炸彈」、「穿透炸彈」、「遙控引爆」3 種道具，單人模式升級為多關卡闖關與困難模式，新增 3 種地圖主題、對稱傳送門、詛咒傳染與後期驟死縮圈（背景音樂同步加速至 1.2 倍）。
 - **12/30** 龍寵換上多關節連動的新版動作繪製，畫面流暢度提升約一倍；支援語音與手勢觸發十多種互動動作（噴火、揮手、搖尾巴、害羞、跳舞、伸懶腰、鞠躬等）。新增首次開機語言選擇畫面；優化陰影與轉身效能、統一單字學習注音格式，並讓路由器主機對講機回應更即時。
 - **12/29** 龍寵死亡畫面現在會保持與主機連線，可直接從主機還原救回龍寵；手動匯出死龍或新蛋不再覆蓋既有的活龍最新備份。修正還原後彩虹可能歸零、主機備份處理、手錶記憶同步與紀念日誤判，並改善多支裝置共用 PIN 時的顯示、防重複與獨立備份還原。
 - **12/28** 新增龍寵記憶系統，記憶直接保存在手錶裡，更換電腦、手機或路由器主機也能延續。每隻龍寵會依日常互動養成不同個性與羈絆等級，並記住習慣、共同回憶、筆記與日記；記憶滿載時改在背景摘要。電腦、手機與路由器主機新增連線後自動備份與手動還原（不包含語音原話）。
@@ -508,6 +509,7 @@ The icons are in the [picture row above](#app-icons).
 
 The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The forum has the day-by-day notes.
 
+- **Dec 31** Expanded Bridge Runner from 4 to 6 chapters (adding Phantom Mist Span and Ember Rift Bridge), introduced 3 new enemy types (Mist Wisp, Shadow Lancer, and Ember Slime) plus a 3-tier unlockable gear appearance system, and optimized HUD/screen redraws. Added Kick, Pierce, and Remote Detonate power-ups to Bomber, upgraded solo play into a multi-stage progression with Hard Mode, and added 3 map themes, symmetric warp pads, curse passing, and late-match Sudden Death shrinking rings (with 1.2x BGM tempo boost).
 - **Dec 30** Upgraded the dragon to articulated multi-part motion with roughly double the animation smoothness, plus over a dozen interactive actions triggered by voice or swipe gestures (fire breath, waving, tail wag, shy blush, dancing, stretching, bowing, and more). Added a first-boot language picker, improved shadow and mirror rendering efficiency, unified Zhuyin formatting for vocabulary lookup, and made router-host walkie-talkie responses more immediate.
 - **Dec 29** The dragon death screen now stays connected so you can restore your dragon from the host, and manually exporting a dead dragon or fresh egg no longer overwrites the latest live-dragon backup. Fixed rainbow counts resetting on restore, host backup handling, memory sync and anniversary detection, and improved display isolation and per-watch backup restores when multiple watches share a PIN on the router host.
 - **Dec 28** Added the Dragon Memory system, stored right on the watch so it carries across computer, phone, and router hosts. Each dragon grows its own personality and bond level from daily play, steps, and chats, remembering habits, milestones, notes, and a diary, with background summarization when full. Computer, phone, and router hosts now auto-backup the dragon on connect and support manual restore (excluding spoken quotes for privacy).
@@ -627,3 +629,4 @@ Bugs, confusing spots, and things you wish it could do are all welcome. Guests c
 ### Images and copyright
 
 All screenshots, icons and interface designs on this page are © 2026 Dreamcloud team, all rights reserved, and are not released under an open license. Do not copy, repost or adapt them, or use them for AI / machine-learning training or generative imitation, without permission. Images carry identifying digital marks. See [COPYRIGHT.md](COPYRIGHT.md).
+
