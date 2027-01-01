@@ -226,7 +226,8 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 - **1/1（開發中・將於後續版本推出）**
   - **龍域冒險（Dragon ARPG）雙人闖關與交易**：新增單人冒險／雙人闖關大廳，支援兩支手錶配對共闖同一地城，道具先吃到歸誰，畫面顯示同伴不同毛色龍寵、血量與連線訊號，倒下後清房半血復活。雙人模式新增「道具交易」與道具庫數量顯示：發起交易須對方同意，雙方於視窗中挑選道具與數量（支援單向贈送），雙方都按下確認才成交，斷線自動取消。
   - **龍域冒險與橋上跑者像素奇幻新介面**：全面換上圓角金框按鈕、三態動作圖示（爪擊／火球／衝刺）、六色元素圖騰與半重疊屬性銘牌、卷軸選單徽章、與主畫面毛色同步的三視角小龍像素精靈，並新增「右手操控 UI／左手操控 UI」切換；橋上跑者大廳、暫停、結算、道具庫與羊皮紙操作說明同步翻新。
-  - **新增元素道具與隱藏寶箱**：新增六色屬性轉換藥水（烈焰、潮汐、森毒、雷鳴、幽暗、霜冰）與屬性相剋循環、五大功能道具（疾風羽毛、石英護盾、吸星磁石、龍炎爆彈、尋寶羅盤）以及偽裝成岩塊的隱藏寶箱。
+  - **新增元素道具、寶箱彩虹道具與恢復藥**：新增六色屬性轉換藥水（烈焰、潮汐、森毒、雷鳴、幽暗、霜冰）與屬性相剋循環、五大功能道具（疾風羽毛、石英護盾、吸星磁石、龍炎爆彈、尋寶羅盤）以及偽裝成岩塊的隱藏寶箱；地城寶箱新增限定掉落「彩虹道具」（約 1/50 機率，沿用飛行地圖火球外框配中央七彩彩虹，返回主畫面可替龍寵變換毛色）與「恢復藥」（戰敗時消耗 1 瓶免除衰弱、立即再戰）。
+  - **橋上跑者六大章節、道具裝備與道具庫**：章節擴充至 6 關（新增第三章「幽霧長橋」與新敵「霧靈」、第五章「燼火斷橋」與新敵「赤紅火史萊姆」，第四章「古鐘塔」加入「暗影劍兵」）；收錄 4 種拾取道具（火星、生命之心、藍色燈火、飛刀組）與三階可解鎖切換裝備（守燈短刀、蒼嵐星銀裝、烈陽炎龍裝），全數於新增的「道具庫」中一覽。
   - **時鐘錶盤模式與體驗優化**：時鐘 App 與設定頁新增數位／指針錶盤切換；龍寵主畫面頂部狀態文字加上高對比半透明膠囊，明亮場景更清晰；統一沙漏載入動畫，優化天空雲朵、樹林與龍寵對決繪製效能，修正龍域冒險開啟選單與道具庫凍結問題，並完成全系統英文介面校正。
 
 <p>
@@ -236,13 +237,24 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
   <img src="docs/screenshots/arpg-hand-menu-20270101.jpg" width="210" alt="龍域冒險暫停選單與左右手操控 UI 切換">
 </p>
 <p>
-  <img src="docs/screenshots/arpg-items-20270101.png" width="420" alt="龍域冒險新增道具圖示：六色屬性轉換藥水、五大功能道具與隱藏寶箱">
-  <img src="docs/screenshots/arpg-elem-badges-20270101.png" width="420" alt="六色元素圖騰徽章與銘牌：火、水、木、雷、暗、冰">
+  <img src="docs/screenshots/arpg-trade-req-20270101.jpg" width="210" alt="雙人交易請求：同意或拒絕">
+  <img src="docs/screenshots/arpg-trade-win-20270101.jpg" width="210" alt="雙人交易視窗：雙方道具列表與確認狀態">
+  <img src="docs/screenshots/arpg-trade-qty-20270101.png" width="210" alt="交易數量選擇器">
+  <img src="docs/screenshots/arpg-library-20270101.jpg" width="210" alt="龍域冒險道具庫與持有數量徽章">
 </p>
 <p>
-  <img src="docs/screenshots/bridge-fantasy-20270101.png" width="210" alt="橋上跑者像素奇幻新介面">
-  <img src="docs/screenshots/clock-analog-20270101.png" width="210" alt="時鐘 App 新增指針錶盤模式">
-  <img src="docs/screenshots/pet-capsule-20270101.png" width="210" alt="龍寵主畫面頂部高對比狀態膠囊">
+  <img src="docs/screenshots/arpg-chest-drops-20270101.png" width="420" alt="龍域冒險寶箱限定稀有掉落：彩虹道具（約 1/50・主畫面變色）與恢復藥（戰敗免衰弱）">
+  <img src="docs/screenshots/arpg-items-20270101.png" width="420" alt="龍域冒險新增道具圖示：六色屬性轉換藥水、五大功能道具與隱藏寶箱">
+</p>
+<p>
+  <img src="docs/screenshots/arpg-elem-badges-20270101.png" width="420" alt="六色元素圖騰徽章與銘牌：火、水、木、雷、暗、冰">
+  <img src="docs/screenshots/bridge-chapters-20270101.png" width="420" alt="橋上跑者六大章節場景（新增第三章幽霧長橋、第五章燼火斷橋）">
+</p>
+<p>
+  <img src="docs/screenshots/bridge-items-20270101.png" width="420" alt="橋上跑者道具與三階裝備一覽">
+  <img src="docs/screenshots/bridge-fantasy-20270101.png" width="200" alt="橋上跑者像素奇幻新介面">
+  <img src="docs/screenshots/clock-analog-20270101.png" width="200" alt="時鐘 App 新增指針錶盤模式">
+  <img src="docs/screenshots/pet-capsule-20270101.png" width="200" alt="龍寵主畫面頂部高對比狀態膠囊">
 </p>
 
 <sub>開發中畫面，實際以正式版為準。</sub>
@@ -536,7 +548,8 @@ The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The 
 - **Jan 1 (In development · Upcoming)**
   - **Dragon ARPG Two-Player Co-op & Trading**: added a Solo Adventure / Co-op Raid lobby to pair two watches into the same dungeon with first-to-pick-up item ownership, distinct partner dragon colors, partner HP & signal bars, and room-clear revives. Added co-op item trading (request → agree → dual-offer window with quantities or one-way gifts; both sides must confirm, auto-cancelled on disconnect) and item-library quantity badges.
   - **Pixel-Fantasy UI Refresh (ARPG & Bridge)**: redesigned Dragon ARPG with rounded bordered buttons, 3-state action icon (claw/fireball/dash), 6-element totems with overlapping plaques, scroll menu badge, 3-view dragon sprites matching your pet's color, and a Right-hand / Left-hand UI toggle; restyled Bridge Runner's lobby, pause, game-over, item library, parchment controls and HUD badges to match.
-  - **New Elemental Potions, Utility Items & Hidden Chests**: added 6 elemental conversion potions (Fire, Water, Wood, Thunder, Dark, Ice), 5 utility items (Gale Feather, Quartz Shield, Star Magnet, Dragonfire Bomb, Treasure Compass), and disguised hidden chests.
+  - **New Elemental Potions, Chest Rainbow & Recovery Potion**: added 6 elemental conversion potions (Fire, Water, Wood, Thunder, Dark, Ice), 5 utility items (Gale Feather, Quartz Shield, Star Magnet, Dragonfire Bomb, Treasure Compass), disguised hidden chests, plus rare chest-only **Rainbow** drops (~1/50, using the flight-map fireball badge frame with a rainbow center, used on the pet home screen to recolor your dragon) and **Recovery Potions** (spend 1 on defeat to avoid weakness).
+  - **Bridge Runner 6 Chapters, Items & 3-Tier Gear**: expanded to 6 chapters (adding Ch.3 Phantom Mist Span with Mist Wisps and Ch.5 Ember Rift Bridge with Ember Slimes, plus Shadow Lancers in Ch.4 Bell Tower), with 4 pickup items (Gold Spark, Heart, Blue Flame, Throwing Knives) and 3 switchable gear tiers (Short Blade, Tempest Silver, Solar Dragon) cataloged in the new Item Library.
   - **Analog Clock Face & Polish**: added a persistent Digital / Analog watch face switch in Clock and Settings; added a high-contrast status capsule on the pet home screen for bright scenes; unified hourglass loading animation, improved sky-cloud/forest/Duel rendering performance, fixed ARPG menu/library freezes, and audited English UI text.
 
 <p>
@@ -546,13 +559,24 @@ The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The 
   <img src="docs/screenshots/arpg-hand-menu-20270101.jpg" width="210" alt="Dragon ARPG pause menu with Right/Left-hand UI toggle">
 </p>
 <p>
-  <img src="docs/screenshots/arpg-items-20270101.png" width="420" alt="Dragon ARPG 6 elemental potions, 5 utility items and hidden chests">
-  <img src="docs/screenshots/arpg-elem-badges-20270101.png" width="420" alt="6 element totem medallions and plaques">
+  <img src="docs/screenshots/arpg-trade-req-20270101.jpg" width="210" alt="Co-op trade request dialog">
+  <img src="docs/screenshots/arpg-trade-win-20270101.jpg" width="210" alt="Co-op dual-offer trade window">
+  <img src="docs/screenshots/arpg-trade-qty-20270101.png" width="210" alt="Trade quantity picker">
+  <img src="docs/screenshots/arpg-library-20270101.jpg" width="210" alt="ARPG Item Library with quantity badges">
 </p>
 <p>
-  <img src="docs/screenshots/bridge-fantasy-20270101.png" width="210" alt="Bridge Runner pixel-fantasy lobby UI">
-  <img src="docs/screenshots/clock-analog-20270101.png" width="210" alt="Clock app Analog watch face mode">
-  <img src="docs/screenshots/pet-capsule-20270101.png" width="210" alt="Pet home screen high-contrast top status capsule">
+  <img src="docs/screenshots/arpg-chest-drops-20270101.png" width="420" alt="Dragon ARPG rare chest drops: Rainbow and Recovery Potion">
+  <img src="docs/screenshots/arpg-items-20270101.png" width="420" alt="Dragon ARPG 6 elemental potions, 5 utility items and hidden chests">
+</p>
+<p>
+  <img src="docs/screenshots/arpg-elem-badges-20270101.png" width="420" alt="6 element totem medallions and plaques">
+  <img src="docs/screenshots/bridge-chapters-20270101.png" width="420" alt="Bridge Runner 6 chapters overview">
+</p>
+<p>
+  <img src="docs/screenshots/bridge-items-20270101.png" width="420" alt="Bridge Runner items and 3-tier gear">
+  <img src="docs/screenshots/bridge-fantasy-20270101.png" width="200" alt="Bridge Runner pixel-fantasy lobby UI">
+  <img src="docs/screenshots/clock-analog-20270101.png" width="200" alt="Clock app Analog watch face mode">
+  <img src="docs/screenshots/pet-capsule-20270101.png" width="200" alt="Pet home screen high-contrast top status capsule">
 </p>
 
 <sub>In-development preview; final version may differ.</sub>
