@@ -223,7 +223,31 @@ Dreamcloud 基於微雪的 [Waveshare ESP32-S3-Touch-AMOLED-1.75C](https://docs.
 
 完整日誌在官網的[更新與開發進度](https://dreamcloud.ccwu.cc/updates/)，討論區也有每天的紀錄。
 
-- **12/31** 橋上跑者擴充至 6 關（新增「幽霧之橋」與「餘燼裂橋」），加入霧靈、暗影劍兵、赤紅火史萊姆 3 種新敵人與三階裝備外觀切換系統，並優化介面與畫面重繪。炸彈人新增「踢炸彈」、「穿透炸彈」、「遙控引爆」3 種道具，單人模式升級為多關卡闖關與困難模式，新增 3 種地圖主題、對稱傳送門、詛咒傳染與後期驟死縮圈（背景音樂同步加速至 1.2 倍）。
+- **1/1（開發中・將於後續版本推出）**
+  - **龍域冒險（Dragon ARPG）雙人闖關與交易**：新增單人冒險／雙人闖關大廳，支援兩支手錶配對共闖同一地城，道具先吃到歸誰，畫面顯示同伴不同毛色龍寵、血量與連線訊號，倒下後清房半血復活。雙人模式新增「道具交易」與道具庫數量顯示：發起交易須對方同意，雙方於視窗中挑選道具與數量（支援單向贈送），雙方都按下確認才成交，斷線自動取消。
+  - **龍域冒險與橋上跑者像素奇幻新介面**：全面換上圓角金框按鈕、三態動作圖示（爪擊／火球／衝刺）、六色元素圖騰與半重疊屬性銘牌、卷軸選單徽章、與主畫面毛色同步的三視角小龍像素精靈，並新增「右手操控 UI／左手操控 UI」切換；橋上跑者大廳、暫停、結算、道具庫與羊皮紙操作說明同步翻新。
+  - **新增元素道具與隱藏寶箱**：新增六色屬性轉換藥水（烈焰、潮汐、森毒、雷鳴、幽暗、霜冰）與屬性相剋循環、五大功能道具（疾風羽毛、石英護盾、吸星磁石、龍炎爆彈、尋寶羅盤）以及偽裝成岩塊的隱藏寶箱。
+  - **時鐘錶盤模式與體驗優化**：時鐘 App 與設定頁新增數位／指針錶盤切換；龍寵主畫面頂部狀態文字加上高對比半透明膠囊，明亮場景更清晰；統一沙漏載入動畫，優化天空雲朵、樹林與龍寵對決繪製效能，修正龍域冒險開啟選單與道具庫凍結問題，並完成全系統英文介面校正。
+
+<p>
+  <img src="docs/screenshots/arpg-hud-20270101.jpg" width="210" alt="龍域冒險新 HUD：元素圖騰銘牌、卷軸選單與三視角龍寵">
+  <img src="docs/screenshots/arpg-coop-lobby-20270101.png" width="210" alt="龍域冒險大廳：單人冒險與雙人闖關">
+  <img src="docs/screenshots/arpg-coop-hud-20270101.jpg" width="210" alt="雙人闖關 HUD：同伴龍寵、血量牌與連線訊號格">
+  <img src="docs/screenshots/arpg-hand-menu-20270101.jpg" width="210" alt="龍域冒險暫停選單與左右手操控 UI 切換">
+</p>
+<p>
+  <img src="docs/screenshots/arpg-items-20270101.png" width="420" alt="龍域冒險新增道具圖示：六色屬性轉換藥水、五大功能道具與隱藏寶箱">
+  <img src="docs/screenshots/arpg-elem-badges-20270101.png" width="420" alt="六色元素圖騰徽章與銘牌：火、水、木、雷、暗、冰">
+</p>
+<p>
+  <img src="docs/screenshots/bridge-fantasy-20270101.png" width="210" alt="橋上跑者像素奇幻新介面">
+  <img src="docs/screenshots/clock-analog-20270101.png" width="210" alt="時鐘 App 新增指針錶盤模式">
+  <img src="docs/screenshots/pet-capsule-20270101.png" width="210" alt="龍寵主畫面頂部高對比狀態膠囊">
+</p>
+
+<sub>開發中畫面，實際以正式版為準。</sub>
+
+- **12/31** 橋上跑者擴充至 6 關（新增「幽霧之橋」與「餘燼裂橋」），加入霧靈、暗影劍兵、赤紅火史萊姆 3 種新敵人與三階裝備外觀切換系統，並優化介面與畫面重繪。炸彈人新增「踢炸彈」、「穿透炸彈」、「遙控引爆」3 種道具，單人模式升級為多關卡闖關與困難模式，新增 3 種地圖主題、對稱傳送門、詛咒傳染與後期驟死縮圈（背景音樂同步加速至 1.2 倍）。龍域冒險（Dragon ARPG）地圖擴充為 6 大生態區（翠草林地、碧水池畔、亂石岩谷、幽暗洞窟、古龍廢墟、石英聖殿）與多樣地形（水域、草叢、岩石、洞穴、斷牆），加入 8 種元素小怪；寶箱新增機率掉落彩虹道具與恢復藥（戰敗免衰弱），並於龍域冒險與橋上跑者新增道具庫。
 - **12/30** 龍寵換上多關節連動的新版動作繪製，畫面流暢度提升約一倍；支援語音與手勢觸發十多種互動動作（噴火、揮手、搖尾巴、害羞、跳舞、伸懶腰、鞠躬等）。新增首次開機語言選擇畫面；優化陰影與轉身效能、統一單字學習注音格式，並讓路由器主機對講機回應更即時。
 - **12/29** 龍寵死亡畫面現在會保持與主機連線，可直接從主機還原救回龍寵；手動匯出死龍或新蛋不再覆蓋既有的活龍最新備份。修正還原後彩虹可能歸零、主機備份處理、手錶記憶同步與紀念日誤判，並改善多支裝置共用 PIN 時的顯示、防重複與獨立備份還原。
 - **12/28** 新增龍寵記憶系統，記憶直接保存在手錶裡，更換電腦、手機或路由器主機也能延續。每隻龍寵會依日常互動養成不同個性與羈絆等級，並記住習慣、共同回憶、筆記與日記；記憶滿載時改在背景摘要。電腦、手機與路由器主機新增連線後自動備份與手動還原（不包含語音原話）。
@@ -509,7 +533,31 @@ The icons are in the [picture row above](#app-icons).
 
 The full log is on the [updates page](https://dreamcloud.ccwu.cc/updates/). The forum has the day-by-day notes.
 
-- **Dec 31** Expanded Bridge Runner from 4 to 6 chapters (adding Phantom Mist Span and Ember Rift Bridge), introduced 3 new enemy types (Mist Wisp, Shadow Lancer, and Ember Slime) plus a 3-tier unlockable gear appearance system, and optimized HUD/screen redraws. Added Kick, Pierce, and Remote Detonate power-ups to Bomber, upgraded solo play into a multi-stage progression with Hard Mode, and added 3 map themes, symmetric warp pads, curse passing, and late-match Sudden Death shrinking rings (with 1.2x BGM tempo boost).
+- **Jan 1 (In development · Upcoming)**
+  - **Dragon ARPG Two-Player Co-op & Trading**: added a Solo Adventure / Co-op Raid lobby to pair two watches into the same dungeon with first-to-pick-up item ownership, distinct partner dragon colors, partner HP & signal bars, and room-clear revives. Added co-op item trading (request → agree → dual-offer window with quantities or one-way gifts; both sides must confirm, auto-cancelled on disconnect) and item-library quantity badges.
+  - **Pixel-Fantasy UI Refresh (ARPG & Bridge)**: redesigned Dragon ARPG with rounded bordered buttons, 3-state action icon (claw/fireball/dash), 6-element totems with overlapping plaques, scroll menu badge, 3-view dragon sprites matching your pet's color, and a Right-hand / Left-hand UI toggle; restyled Bridge Runner's lobby, pause, game-over, item library, parchment controls and HUD badges to match.
+  - **New Elemental Potions, Utility Items & Hidden Chests**: added 6 elemental conversion potions (Fire, Water, Wood, Thunder, Dark, Ice), 5 utility items (Gale Feather, Quartz Shield, Star Magnet, Dragonfire Bomb, Treasure Compass), and disguised hidden chests.
+  - **Analog Clock Face & Polish**: added a persistent Digital / Analog watch face switch in Clock and Settings; added a high-contrast status capsule on the pet home screen for bright scenes; unified hourglass loading animation, improved sky-cloud/forest/Duel rendering performance, fixed ARPG menu/library freezes, and audited English UI text.
+
+<p>
+  <img src="docs/screenshots/arpg-hud-20270101.jpg" width="210" alt="Dragon ARPG pixel-fantasy HUD">
+  <img src="docs/screenshots/arpg-coop-lobby-20270101.png" width="210" alt="Dragon ARPG Solo / Co-op lobby">
+  <img src="docs/screenshots/arpg-coop-hud-20270101.jpg" width="210" alt="Dragon ARPG co-op HUD with partner HP and signal bars">
+  <img src="docs/screenshots/arpg-hand-menu-20270101.jpg" width="210" alt="Dragon ARPG pause menu with Right/Left-hand UI toggle">
+</p>
+<p>
+  <img src="docs/screenshots/arpg-items-20270101.png" width="420" alt="Dragon ARPG 6 elemental potions, 5 utility items and hidden chests">
+  <img src="docs/screenshots/arpg-elem-badges-20270101.png" width="420" alt="6 element totem medallions and plaques">
+</p>
+<p>
+  <img src="docs/screenshots/bridge-fantasy-20270101.png" width="210" alt="Bridge Runner pixel-fantasy lobby UI">
+  <img src="docs/screenshots/clock-analog-20270101.png" width="210" alt="Clock app Analog watch face mode">
+  <img src="docs/screenshots/pet-capsule-20270101.png" width="210" alt="Pet home screen high-contrast top status capsule">
+</p>
+
+<sub>In-development preview; final version may differ.</sub>
+
+- **Dec 31** Expanded Bridge Runner from 4 to 6 chapters (adding Phantom Mist Span and Ember Rift Bridge), introduced 3 new enemy types (Mist Wisp, Shadow Lancer, and Ember Slime) plus a 3-tier unlockable gear appearance system, and optimized HUD/screen redraws. Added Kick, Pierce, and Remote Detonate power-ups to Bomber, upgraded solo play into a multi-stage progression with Hard Mode, and added 3 map themes, symmetric warp pads, curse passing, and late-match Sudden Death shrinking rings (with 1.2x BGM tempo boost). Expanded Dragon ARPG to 6 biomes with varied terrain (ponds, grass, rocks, caves, ruins) and 8 elemental monsters, added chest Rainbow drops and Recovery Potions, and added Item Libraries to both ARPG and Bridge.
 - **Dec 30** Upgraded the dragon to articulated multi-part motion with roughly double the animation smoothness, plus over a dozen interactive actions triggered by voice or swipe gestures (fire breath, waving, tail wag, shy blush, dancing, stretching, bowing, and more). Added a first-boot language picker, improved shadow and mirror rendering efficiency, unified Zhuyin formatting for vocabulary lookup, and made router-host walkie-talkie responses more immediate.
 - **Dec 29** The dragon death screen now stays connected so you can restore your dragon from the host, and manually exporting a dead dragon or fresh egg no longer overwrites the latest live-dragon backup. Fixed rainbow counts resetting on restore, host backup handling, memory sync and anniversary detection, and improved display isolation and per-watch backup restores when multiple watches share a PIN on the router host.
 - **Dec 28** Added the Dragon Memory system, stored right on the watch so it carries across computer, phone, and router hosts. Each dragon grows its own personality and bond level from daily play, steps, and chats, remembering habits, milestones, notes, and a diary, with background summarization when full. Computer, phone, and router hosts now auto-backup the dragon on connect and support manual restore (excluding spoken quotes for privacy).
